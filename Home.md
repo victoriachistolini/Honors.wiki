@@ -1,6 +1,9 @@
-Welcome to the Honors wiki!
+# Welcome ...
+
+to the Honors Thesis Drafting Page!
 
 Here we will provide descriptions of the experiments that we run and essential figures.
+
 ***
 # **Organization of paper:**
 
