@@ -2,7 +2,7 @@
 
 to the Honors Thesis Drafting Page!
 
-Here we will provide descriptions of the experiments that we run and essential figures.
+Here we will provide descriptions of the experiments that we run and essential figures and a draft of our project write up.
 
 ***
 # **Organization of paper:**
@@ -11,4 +11,4 @@ Chapter 1: Introduction
 
 
 
-Chapter 2: The sliding window parameter 
+Chapter 2: The Sliding Window Parameter 
